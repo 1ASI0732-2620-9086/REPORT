@@ -228,6 +228,16 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
         - [Entrevista 3](#entrevista-3)
         - [Entrevista 4](#entrevista-4)
     - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
+  - [6.4. Auditoría de Experiencias de Usuario](#64-auditoría-de-experiencias-de-usuario)
+    - [6.4.1. Auditoría realizada](#641-auditoría-realizada)
+      - [6.4.1.1. Información del grupo auditado](#6411-información-del-grupo-auditado)
+      - [6.4.1.2. Cronograma de auditoría realizada](#6412-cronograma-de-auditoría-realizada)
+      - [6.4.1.3. Contenido de auditoría realizada](#6413-contenido-de-auditoría-realizada)
+    - [6.4.2. Auditoría recibida](#642-auditoría-recibida)
+      - [6.4.2.1. Información del grupo auditor](#6421-información-del-grupo-auditor)
+      - [6.4.2.2. Cronograma de auditoría recibida](#6422-cronograma-de-auditoría-recibida)
+      - [6.4.2.3. Contenido de auditoría recibida](#6423-contenido-de-auditoría-recibida)
+      - [6.4.2.4. Resumen de modificaciones](#6424-resumen-de-modificaciones)
 - [Capítulo VII: DevOps Practices](#capítulo-vii-devops-practices)
   - [7.1. Continuous Integration](#71-continuous-integration)
     - [7.1.1. Tools and Practices](#711-tools-and-practices)
@@ -324,6 +334,12 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
       - [Dependencias para la ejecución](#dependencias-para-la-ejecución)
       - [Trazabilidad y estimación consolidada](#trazabilidad-y-estimación-consolidada)
       - [Criterios de preparación y terminación](#criterios-de-preparación-y-terminación)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
     - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
       - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
       - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
@@ -4455,6 +4471,181 @@ A partir de los hallazgos en las entrevistas y la revisión de todos los wirefra
 | 5 | **Pacientes - Búsqueda de recetas (Móvil):** Según las entrevistas (Fernanda), la vista móvil del historial clínico carece de una barra de búsqueda rápida para encontrar medicamentos específicos o indicaciones pasadas. | **H7: Flexibilidad y eficiencia de uso** | 2 | Incorporar un campo de búsqueda (Search bar) en la interfaz móvil del paciente para filtrar documentos o recetas por palabras clave. |
 | 6 | **Pacientes - Privacidad de informes (Móvil):** La app del paciente no cuenta con controles explícitos para gestionar qué médicos tienen acceso a su historial clínico completo (necesidad expresada por Maricielo). | **H3: Control y libertad del usuario** | 3 | Añadir una sección de "Permisos" o un botón de visibilidad en los documentos, permitiendo a la paciente habilitar o revocar el acceso a su información. |
 
+## 6.4. Auditoría de Experiencias de Usuario
+
+La auditoría cruzada distingue la evaluación realizada por MAX sobre otro producto y la que un grupo contraparte realiza sobre MAX. En este apartado se incorpora el informe aportado por el equipo sobre VetPass, evaluado por MAX con el formato del Anexo D. Los resultados corresponden a VetPass y sus versiones indicadas.
+
+### 6.4.1. Auditoría realizada
+
+#### 6.4.1.1. Información del grupo auditado
+
+| Campo | Información |
+|---|---|
+| Grupo auditado | PawCode Studio |
+| Producto y versión evaluada | VetPass 1.2.0, según el informe de auditoría aportado |
+| Segmento profesional | Personal de clínicas veterinarias que registra atenciones y cartillas |
+| Segmento de clientes | Dueños de perros y gatos que consultan cartilla e historial |
+| Landing | [VetPass Landing](https://vetpass-landing.vercel.app) |
+| Aplicación web | [VetPass Web para clínicas](https://vetpass-web.vercel.app) |
+| Aplicación móvil | [Distribución Android de VetPass](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/releases/latest/download/vetpass.apk). El enlace corresponde a la versión más reciente publicada. |
+| Grupo evaluador | Max Startup |
+| Integrantes del grupo evaluador | Landauri Preciado, Stephano Mayrson; Ojanama Abanto, Johnny Alexander; Espinoza Quijandria, Oscar Leonardo |
+
+La identificación del producto y sus canales se contrastó con el [repositorio de VetPass](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass). La versión y los recorridos de la auditoría se conservan según el informe recibido del equipo.
+
+#### 6.4.1.2. Cronograma de auditoría realizada
+
+Las fechas, horas de Lima, canales y participantes se transcriben del registro de auditoría aportado por el equipo.
+
+| Sesión | Fecha | Hora | Canal | Participantes |
+|---|---|---|---|---|
+| Preparación y recorrido guiado | 24/11/2026 | 17:00–17:40 | Google Meet | Dos integrantes de Max Startup; Joaquin Cuba y Nelson Guerrero, de PawCode Studio |
+| Sesión 1, personal de clínica | 25/11/2026 | 15:00–16:10 | Google Meet | Un integrante de Max Startup, moderador; Carlos Mendoza Farfán y Rocío Salazar Ponce |
+| Sesión 2, dueños de mascota | 26/11/2026 | 10:00–11:00 | Google Meet | Un integrante de Max Startup, moderador; Diana Chumpitaz Vera y Stephano Espinoza Cueva |
+| Presentación del informe | 27/11/2026 | 18:00–19:00 | Discord | Los tres integrantes de Max Startup; Joaquin Cuba y Nelson Guerrero |
+
+#### 6.4.1.3. Contenido de auditoría realizada
+
+**UX Heuristics & Principles Evaluation · Usabilidad, diseño inclusivo y arquitectura de información.**
+
+| | |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | Diseño de Experimentos de Ingeniería de Software |
+| NRC | 9086 |
+| Profesores | Todos |
+| Auditor | Max Startup |
+| Clientes | Carlos Mendoza Farfán, Rocío Salazar Ponce, Diana Chumpitaz Vera y Stephano Espinoza Cueva |
+| Sitio o app a evaluar | VetPass: landing page, aplicación web y aplicación móvil |
+
+**Tareas evaluadas.**
+
+1. Entender qué ofrece VetPass e ingresar a la aplicación.
+2. Iniciar sesión en la web.
+3. Encontrar a una mascota por el nombre de su dueña y leer su cartilla.
+4. Registrar una atención con receta.
+5. Dar acceso a un cliente.
+6. Consultar en la app móvil cuándo toca la próxima dosis.
+
+**Tareas no incluidas en esta versión:** pago en línea, facturación, inventario de medicamentos, reportes de la clínica y recuperación de contraseña.
+
+**Escala de severidad.**
+
+| Nivel | Descripción |
+|---|---|
+| 1 | Problema superficial: el usuario lo supera con facilidad o ocurre muy pocas veces. Se corrige si hay tiempo. |
+| 2 | Problema menor: ocurre con más frecuencia o cuesta un poco más superarlo. Prioridad baja para la siguiente versión. |
+| 3 | Problema mayor: ocurre con frecuencia o el usuario no logra resolverlo. Prioridad alta. |
+| 4 | Problema muy grave: impide continuar. Debe corregirse antes del lanzamiento. |
+
+**Tabla resumen.**
+
+| # | Problema | Escala de severidad | Heurística o principio violado |
+|---|---|---|---|
+| 1 | «Dar acceso» no explica qué recibe el cliente | 3 | Usability: Ayuda y documentación |
+| 2 | La cartilla muestra la próxima dosis solo como fecha | 3 | Usability: Correspondencia entre el sistema y el mundo real |
+| 3 | El registro de una atención no ofrece motivos frecuentes | 3 | Usability: Eficiencia y flexibilidad de uso |
+| 4 | El título de la portada no se dirige a la clínica | 2 | Information Architecture: Is it findable? |
+
+**PROBLEMA #1: «Dar acceso» no explica qué recibe el cliente**
+
+**Severidad:** 3
+
+**Heurística violada:** Usability — Ayuda y documentación.
+
+**Problema:** «Dar acceso» no indica qué recibe el cliente ni cómo llega la contraseña temporal. Los participantes esperaban un correo, una contraseña en pantalla o una tarjeta impresa, y ninguna de las tres interpretaciones se puede confirmar antes de pulsar el botón. La acción tampoco explica que la contraseña es temporal ni qué debe hacer el dueño después.
+
+![Problema 1: dar acceso](assets/auditoria-vetpass/6.4.2-problema-1-dar-acceso.png)
+
+*Figura 6.9. Acción «Dar acceso» sin detalle del resultado, en la versión 1.2.0.*
+
+**Recomendación:** Abrir un diálogo que explique el envío de la contraseña temporal, muestre el correo registrado y permita imprimir una invitación con el código QR de descarga.
+
+**PROBLEMA #2: La cartilla muestra la próxima dosis solo como fecha**
+
+**Severidad:** 3
+
+**Heurística violada:** Usability — Correspondencia entre el sistema y el mundo real.
+
+**Problema:** La cartilla muestra la próxima dosis solo como fecha. Los dueños tuvieron que calcular los días que faltaban y dos confundieron una fecha vencida con la próxima dosis. La vista no ofrece el plazo en días ni separa la dosis próxima de las vencidas.
+
+![Problema 2: próxima dosis](assets/auditoria-vetpass/6.4.2-problema-2-proxima-dosis.png)
+
+*Figura 6.10. Cartilla con la próxima dosis solo como fecha, en la versión 1.2.0.*
+
+**Recomendación:** Acompañar la fecha con una cuenta regresiva («en 12 días» o «vencida hace 3 días») y separar el estado de las dosis vencidas del de la próxima dosis.
+
+**PROBLEMA #3: El registro de una atención no ofrece motivos frecuentes**
+
+**Severidad:** 3
+
+**Heurística violada:** Usability — Eficiencia y flexibilidad de uso.
+
+**Problema:** El formulario de nueva atención obliga a escribir el motivo, los hallazgos, el diagnóstico y el tratamiento desde cero. El personal tarda más de un minuto en una atención frecuente y repite estructuras que ya conoce. No hay atajos para los motivos más comunes.
+
+![Problema 3: formulario sin plantillas](assets/auditoria-vetpass/6.4.2-problema-3-plantillas.png)
+
+*Figura 6.11. Formulario de nueva atención sin motivos frecuentes, en la versión 1.2.0.*
+
+**Recomendación:** Ofrecer plantillas de motivos frecuentes que completen el motivo y una estructura editable del diagnóstico y del tratamiento, sin impedir cambiar cualquier campo.
+
+**PROBLEMA #4: El título de la portada no se dirige a la clínica**
+
+**Severidad:** 2
+
+**Heurística violada:** Information Architecture — Is it findable?
+
+**Problema:** El título principal de la portada habla de «la cartilla que no se pierde» y no menciona el tiempo que la clínica deja de perder buscando antecedentes. La sección para clínicas aparece después del pliegue, así que el visitante de ese segmento no encuentra su mensaje en el primer bloque.
+
+![Problema 4: título de la portada](assets/auditoria-vetpass/6.4.2-problema-4-landing.png)
+
+*Figura 6.12. Portada con el título genérico, sin mensaje para clínicas, en la versión 1.2.0.*
+
+**Recomendación:** Probar un título dirigido a clínicas en la portada, con el beneficio de tiempo como eje y una llamada a «Solicitar una demostración».
+
+##### Seguimiento informado por el equipo de VetPass
+
+El material aportado atribuye las correcciones a VetPass en el sprint 3 y a la versión 1.3.0. GitHub registra las PR #32, #33 y #34 como fusionadas. Los comportamientos sujetos a variantes se describen con esa condición. La publicación de la versión indicada y el resultado de sus pruebas se citan tal como constan en el material aportado y en la descripción de las PR.
+
+| # | Hallazgo | Severidad | Cambio | Pull request |
+|---|---|---|---|---|
+| 1 | «Dar acceso» no explica qué recibe el cliente | 3 | Diálogo con la contraseña temporal y la invitación imprimible con QR; la tarjeta no incluye la contraseña. | [#32](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/pull/32) |
+| 2 | La cartilla muestra la próxima dosis solo como fecha | 3 | Cuenta regresiva «en 12 días» o «vencida hace 3 días» junto a la fecha, en la condición experimental de EXP02. | [#33](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/pull/33) |
+| 3 | El registro de una atención no ofrece motivos frecuentes | 3 | Cinco plantillas editables que completan motivo, diagnóstico y tratamiento. | [#32](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/pull/32) |
+| 4 | El título de la portada no se dirige a la clínica | 2 | Título alternativo para clínicas en la portada, con sorteo en el navegador y medición del clic. | [#34](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/pull/34) |
+
+**Hallazgo 1.** El diálogo «Dar acceso» ahora explica que la contraseña es temporal, muestra el correo registrado y, en la condición experimental de EXP01, ofrece «Imprimir invitación» con el código QR de descarga y el usuario. La tarjeta impresa no lleva la contraseña. El cambio está en la PR #32 y se verificó con una prueba de sistema que crea clientes hasta obtener una condición experimental y comprueba que la tarjeta no contiene la contraseña.
+
+**Hallazgo 2.** La cartilla de la condición experimental de EXP02 muestra los días que faltan o que pasaron desde la próxima dosis, junto a la fecha. La medición se completa con una pregunta única sobre cuándo toca volver, que se registra como `next_dose_answered`. El cambio está en la PR #33.
+
+**Hallazgo 3.** El formulario de nueva atención incorpora cinco plantillas —control anual, vacunación, desparasitación, control de peso y dermatológico— que completan el motivo y una estructura sugerida del diagnóstico y del tratamiento. Cualquier campo se puede editar y se guarda lo escrito. El cambio está en la PR #32.
+
+**Hallazgo 4.** La portada sortea un título dirigido a clínicas en la condición experimental de EXP05 y registra `landing_viewed` y `landing_cta_clicked` con la variante. La PR #34 contiene el cambio y las pruebas de sistema de las dos condiciones.
+
+### 6.4.2. Auditoría recibida
+
+**Estado de registro: pendiente de incorporar el informe de un grupo contraparte que evalúe a MAX.** La evaluación anterior corresponde al trabajo realizado por MAX sobre VetPass.
+
+#### 6.4.2.1. Información del grupo auditor
+
+Se registrarán el grupo contraparte y los integrantes que evalúen el producto MAX.
+
+#### 6.4.2.2. Cronograma de auditoría recibida
+
+| Actividad | Fecha y hora | Lugar o canal | Participantes |
+|---|---|---|---|
+| Sesión formal de evaluación de MAX | Por registrar | Por registrar | Grupo contraparte y representantes de MAX |
+
+#### 6.4.2.3. Contenido de auditoría recibida
+
+Se adjuntará el informe entregado por el grupo contraparte con los flujos evaluados, la escala 1–4, los hallazgos, las capturas y las recomendaciones del Anexo D.
+
+#### 6.4.2.4. Resumen de modificaciones
+
+| Hallazgo sobre MAX | Severidad | Acción y evidencia de verificación | Referencia de cambio o PR |
+|---|---|---|---|
+| Pendiente de informe externo | — | Por registrar después de recibir y evaluar cada hallazgo | — |
+
 # Capítulo VII: DevOps Practices
 
 ## 7.1. Continuous Integration
@@ -4873,12 +5064,49 @@ Las preguntas basadas en creencias permiten contrastar una expectativa. Las expl
 | ERQ-04 | Exploratoria | ¿En qué pasos y por qué se solicita ayuda o se abandona una tarea de agenda? | Explicar los resultados de ERQ-02 y orientar iteraciones |
 | ERQ-05 | Exploratoria | ¿Qué ajustes y dificultades de lectura consideran relevantes los médicos durante las tareas móviles? | Explicar los resultados de ERQ-03 sin interpretar cada cambio de ajuste como éxito |
 | ERQ-06 | Exploratoria | ¿Qué condiciones de acceso y control necesitarían los pacientes para consultar documentación en un flujo específico? | Reducir KG-04 antes de plantear experimentos sobre un portal no acreditado |
+| ERQ-07 | Exploratorio comparativo | ¿Una portada que distingue el ingreso médico del alcance futuro para pacientes reduce la selección de rutas equivocadas? | EP-LP · claridad de los perfiles de acceso |
+| ERQ-08 | Exploratorio comparativo | ¿Mostrar qué adjuntos se guardaron y cuáles fallaron ayuda a recuperar una carga parcial sin repetir el registro? | BG-03 · evitar repeticiones de carga |
+| ERQ-09 | Ensayo técnico | ¿Una respuesta de conflicto con código estable permite distinguir una edición obsoleta de un fallo genérico sin exponer datos? | EP-02/EP-04 · integridad de las ediciones |
+| ERQ-10 | Exploratorio comparativo | ¿Un estado de error con acción explícita de reintento permite volver a abrir el estudio correcto sin salir de la ficha? | BG-03 · recuperar la consulta de estudios |
 
 Los valores de 30 y 40 segundos son diferencias mínimas propuestas para planificar; se revisarán con el piloto y con el equipo antes de la fase confirmatoria. No se presentan como ahorros ya obtenidos.
 
 Para ERQ-01, las preguntas de contexto delimitan el experimento: **quién**, médicos; **qué**, localizar y abrir un estudio sintético correcto; **dónde**, web en entorno de prueba; **cuándo**, durante una tarea con límite de 180 segundos; **por qué**, reducir la carga de búsqueda; **cómo**, comparando A y B con casos equivalentes. La misma delimitación se aplica a las otras preguntas seleccionadas.
 
 ### 8.1.4. Question Backlog.
+
+El backlog amplio contiene **10 preguntas de investigación**. El backlog profundo traza las mismas **10 preguntas a 10 tarjetas verificables** de 8.1.5. Las tres primeras conservan su condición de candidatas confirmatorias. Las otras siete son evaluaciones exploratorias, subestudios o ensayos técnicos con reglas de decisión propias.
+
+La prioridad utiliza una escala de 1 a 5 para confianza en la creencia actual (C), riesgo de decidir sin evidencia (R), impacto (I) e interés (J). Se calcula como `P = (6 - C) + R + I + J`. Se ordena primero por P descendente, luego por mayor riesgo y, si persiste el empate, por el identificador menor. Los puntajes son estimaciones de planificación.
+
+| Orden | Pregunta | C | R | I | J | P | Estado propuesto |
+|---:|---|---:|---:|---:|---:|---:|---|
+| 1 | ERQ-01 | 2 | 5 | 5 | 5 | 19 | Confirmatorio candidato. Diseño pendiente de ejecución. |
+| 2 | ERQ-02 | 2 | 5 | 5 | 4 | 18 | Confirmatorio candidato. Diseño pendiente de ejecución. |
+| 3 | ERQ-03 | 1 | 4 | 4 | 5 | 18 | Confirmatorio candidato. Diseño pendiente de ejecución. |
+| 4 | ERQ-07 | 2 | 4 | 4 | 5 | 17 | Exploratorio comparativo. Diseño pendiente de ejecución. |
+| 5 | ERQ-08 | 2 | 4 | 4 | 4 | 16 | Exploratorio comparativo. Diseño pendiente de ejecución. |
+| 6 | ERQ-04 | 2 | 4 | 4 | 3 | 15 | Exploratorio asociado a EXP-02. Diseño pendiente de ejecución. |
+| 7 | ERQ-06 | 1 | 4 | 4 | 2 | 15 | Exploratorio de concepto. Diseño pendiente de ejecución. |
+| 8 | ERQ-09 | 2 | 4 | 4 | 3 | 15 | Ensayo técnico. Diseño pendiente de ejecución. |
+| 9 | ERQ-10 | 2 | 3 | 4 | 4 | 15 | Exploratorio comparativo. Diseño pendiente de ejecución. |
+| 10 | ERQ-05 | 2 | 3 | 3 | 3 | 13 | Exploratorio asociado a EXP-03. Diseño pendiente de ejecución. |
+
+| Backlog profundo | Tarjeta | Relación con el negocio | Plataforma principal |
+|---|---|---|---|
+| ERQ-01 | EXP-01 | BG-03 · eficiencia al localizar estudios | Web |
+| ERQ-02 | EXP-02 | BG-04 · operación correcta de agenda | Web |
+| ERQ-03 | EXP-03 | BG-05 · utilidad de la personalización | Android |
+| ERQ-07 | EXP-07 | EP-LP · claridad de los perfiles de acceso | Landing |
+| ERQ-08 | EXP-08 | BG-03 · evitar repeticiones de carga | Web y API de prueba |
+| ERQ-04 | EXP-04 | BG-04 · identificar fricción en agenda | Web |
+| ERQ-06 | EXP-06 | KG-04 · comprensión del acceso para pacientes | Prototipo navegable |
+| ERQ-09 | EXP-09 | EP-02/EP-04 · integridad de las ediciones | Backend y contrato web |
+| ERQ-10 | EXP-10 | BG-03 · recuperar la consulta de estudios | Android |
+| ERQ-05 | EXP-05 | BG-05 · detectar barreras de lectura | Android |
+
+<details>
+<summary>Priorización inicial de seis preguntas y tres tarjetas</summary>
 
 Se mantiene un backlog amplio de seis preguntas y uno profundo con las tres preguntas que tienen Experiment Cards. El backlog contiene preguntas de investigación, no una lista de funcionalidades por implementar.
 
@@ -4905,9 +5133,13 @@ Se ordena por P descendente. En caso de empate se prioriza el mayor riesgo; si p
 | ERQ-02 | EXP-02 | BG-04: gestión correcta de agenda | Web |
 | ERQ-03 | EXP-03 | BG-05: utilidad de la personalización | Android |
 
+</details>
+
 ### 8.1.5. Experiment Cards.
 
 Cada tarjeta contiene un frente con pregunta, motivación, hipótesis y la intervención mínima útil; el reverso define medidas, condiciones y escala. Las métricas M-01 a M-10 se definen de manera única en 8.2.2. Sus referencias en las tarjetas no crean métricas adicionales.
+
+La ampliación incorpora EXP-04 a EXP-10. Sus medidas complementarias X-04 a X-10 se detallan en 8.2.2. EXP-04 y EXP-05 profundizan en observaciones de EXP-02 y EXP-03, respectivamente.
 
 #### Experiment Card EXP-01: Localización de estudios
 
@@ -4959,6 +5191,8 @@ Cada tarjeta contiene un frente con pregunta, motivación, hipótesis y la inter
 | Control de riesgo | Las dos variantes rechazan cruces de horario. No se desactiva una validación para favorecer al tratamiento ni se modifican citas reales |
 | Estado | Diseño pendiente de ejecución; no acredita adopción del módulo ni ausencia de errores en producción |
 
+La restricción de cruces de horario es una condición del diseño de EXP-02. Antes de los pilotos se comprobará que A y B apliquen las mismas reglas con casos sintéticos y se congelará el comportamiento observado.
+
 #### Experiment Card EXP-03: Legibilidad en Android
 
 **Frente**
@@ -4984,7 +5218,183 @@ Cada tarjeta contiene un frente con pregunta, motivación, hipótesis y la inter
 | Control de riesgo | Las ayudas de accesibilidad habituales permanecen disponibles en A y B. No se exige utilizar una configuración incómoda para generar contraste |
 | Estado | Diseño pendiente de ejecución; no se infiere reducción de fatiga física ni adopción durante dos semanas |
 
+#### Experiment Card EXP-04: Puntos de ayuda y abandono en agenda
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-04 · ¿En qué pasos y por qué se pide ayuda o se abandona una tarea de agenda? |
+| Por qué | BG-04 · identificar fricción en agenda. Referencia en MAX: US-TB-19 a US-TB-21. |
+| Hipótesis o propósito | Pregunta exploratoria. Se clasifican los motivos sin asumir por anticipado cuál es el más frecuente. |
+| Intervención mínima útil | Hoja de observación con códigos de paso y entrevista breve posterior; sin nueva variante clínica. |
+| Segmento y plataforma | Médicos de EXP-02 · Web. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio asociado a EXP-02. Referencia: Recorrido y tareas de EXP-02. Evaluación: Hoja de observación con códigos de paso y entrevista breve posterior; sin nueva variante clínica. |
+| Métrica o evidencia | M-08 y X-04 · distribución de primera ayuda o abandono por paso. |
+| Tarea | Observar selección, fecha, revisión y guardado; preguntar por el motivo después de la medición. |
+| Escala | Subestudio en el piloto previsto de EXP-02. Sin generar participantes o pares adicionales. |
+| Regla de decisión | Proponer una mejora si la misma barrera aparece en al menos dos participantes y coincide con el paso observado. Umbral descriptivo. |
+| Control de riesgo | Registrar ayuda sin negar asistencia y sin almacenar texto clínico. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-05: Preferencias y barreras de lectura
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-05 · ¿Qué ajustes y dificultades de lectura consideran relevantes los médicos durante las tareas móviles? |
+| Por qué | BG-05 · detectar barreras de lectura. Referencia en MAX: EXP-03 y ajustes Android existentes. |
+| Hipótesis o propósito | Pregunta exploratoria. Se observarán barreras y ajustes elegidos sin asumir que cambiar un ajuste implica mejora. |
+| Intervención mínima útil | Rúbrica de barreras y consulta posterior sobre la utilidad de los ajustes. |
+| Segmento y plataforma | Médicos de EXP-03 · Android. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio asociado a EXP-03. Referencia: Batería móvil de EXP-03. Evaluación: Rúbrica de barreras y consulta posterior sobre la utilidad de los ajustes. |
+| Métrica o evidencia | M-07, M-09 y X-05 · frecuencia descriptiva de barreras por tarea. |
+| Tarea | Registrar categorías como texto, contraste o identificación de la acción; preguntar qué opción ayudó después de la tarea. |
+| Escala | Subestudio del piloto de EXP-03. Sus observaciones no cuentan como muestra independiente. |
+| Regla de decisión | Priorizar barreras reproducibles o repetidas en dos médicos, con la pantalla y condición asociadas. |
+| Control de riesgo | La preferencia declarada no sustituye el desempeño observado. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-06: Comprensión del acceso a documentos por pacientes
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-06 · ¿Qué condiciones de acceso y control necesitan comprender los pacientes antes de consultar documentación? |
+| Por qué | KG-04 · comprensión del acceso para pacientes. Referencia en MAX: ERQ-06 y contexto de los capítulos II y IV. |
+| Hipótesis o propósito | Pregunta exploratoria. Se comprueba si las personas distinguen alcance, duración y revocación del acceso propuesto. |
+| Intervención mínima útil | Prototipo sin autenticación que muestra alcance y revocación. |
+| Segmento y plataforma | Adultos del segmento paciente · Prototipo navegable. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio de concepto. Referencia: Explicación textual del concepto. Evaluación: Prototipo sin autenticación que muestra alcance y revocación. |
+| Métrica o evidencia | X-06 · comprensión de alcance, plazo y revocación. |
+| Tarea | Explicar quién ve un documento de ejemplo, hasta cuándo y cómo se retira el acceso. |
+| Escala | Piloto cualitativo propuesto de 5 pacientes. Reclutamiento pendiente. |
+| Regla de decisión | Corregir cualquier interpretación que deje al participante sin saber quién verá el documento o cómo retirar el acceso. |
+| Control de riesgo | Sin portal real, cuentas, permisos persistentes ni archivos clínicos. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-07: Claridad de acceso desde la landing
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-07 · ¿Una portada que distingue el ingreso médico del alcance futuro para pacientes reduce la selección de rutas equivocadas? |
+| Por qué | EP-LP · claridad de los perfiles de acceso. Referencia en MAX: US-TB-26 a US-TB-28 y revisión UX de la landing de MAX. |
+| Hipótesis o propósito | B disminuye errores de selección frente al texto actual sin dificultar la llegada del médico al acceso. |
+| Intervención mínima útil | Llamadas a la acción diferenciadas con claridad sobre el MVP. |
+| Segmento y plataforma | Visitantes con perfil médico o paciente · Landing. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio comparativo. Referencia: Textos y llamadas a la acción de referencia. Evaluación: Llamadas a la acción diferenciadas con claridad sobre el MVP. |
+| Métrica o evidencia | X-07 · selección de destino correcto por segmento. |
+| Tarea | Señalar el destino que corresponde al rol y explicar qué se puede hacer hoy, sin enviar el formulario. |
+| Escala | Piloto exploratorio de 6 visitantes, idealmente 3 por segmento, con casos equivalentes AB/BA. |
+| Regla de decisión | Avanzar si mejora el destino correcto y ningún paciente interpreta el registro médico como un portal propio en B. |
+| Control de riesgo | Sin iniciar sesión ni recopilar correos, IP o identificadores. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-08: Recuperación de cargas de adjuntos
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-08 · ¿Mostrar qué adjuntos se guardaron y cuáles fallaron ayuda a recuperar una carga parcial sin repetir el registro? |
+| Por qué | BG-03 · evitar repeticiones de carga. Referencia en MAX: US-TB-15, US-TB-23 y TS-TB-06. |
+| Hipótesis o propósito | B aumenta la recuperación del archivo pendiente sin duplicación frente al mensaje de referencia. |
+| Intervención mínima útil | Resumen por archivo con una indicación de reintentar solo pendientes. |
+| Segmento y plataforma | Médicos del consultorio · Web y API de prueba. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio comparativo. Referencia: Mensaje y reintento actuales en la prueba. Evaluación: Resumen por archivo con una indicación de reintentar solo pendientes. |
+| Métrica o evidencia | X-08 · reintentos correctos sin duplicar la consulta ni adjuntos. |
+| Tarea | Guardar una atención sintética con dos adjuntos y recuperar uno cuyo fallo fue simulado. |
+| Escala | 6 médicos en piloto AB/BA, con fallos controlados equivalentes. |
+| Regla de decisión | Continuar si mejora la tasa de recuperación y se observan cero duplicaciones en B. Registrar pérdidas de captura. |
+| Control de riesgo | Fallo inyectado exclusivamente en el entorno de prueba. Archivos pequeños y sintéticos. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-09: Respuesta recuperable a una edición obsoleta
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-09 · ¿Una respuesta de conflicto con código estable permite distinguir una edición obsoleta de un fallo genérico sin exponer datos? |
+| Por qué | EP-02/EP-04 · integridad de las ediciones. Referencia en MAX: TS-TB-04 y control de versión actual. |
+| Hipótesis o propósito | B permite identificar el conflicto en los casos previstos y conserva la protección por propietario. |
+| Intervención mínima útil | Contrato 409 versionado con código de negocio, acción de recarga y sin contenido del expediente. |
+| Segmento y plataforma | Equipo técnico en integración aislada · Backend y contrato web. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Ensayo técnico. Referencia: Respuesta actual ante versión obsoleta. Evaluación: Contrato 409 versionado con código de negocio, acción de recarga y sin contenido del expediente. |
+| Métrica o evidencia | X-09 · contratos de conflicto aprobados y controles de autorización. |
+| Tarea | Ejecutar edición válida, versión obsoleta y acceso fuera del propietario con registros sintéticos. |
+| Escala | Matriz propuesta de al menos 6 casos técnicos. No corresponde a tamaño de muestra de usuarios. |
+| Regla de decisión | Aceptar B solo con todos los contratos críticos aprobados, sin sobrescritura obsoleta ni exposición del registro. |
+| Control de riesgo | Conservar controles de propietario. Evitar guardar valores clínicos en informes o trazas. |
+| Estado | Diseño pendiente de ejecución. |
+
+
+#### Experiment Card EXP-10: Recuperación del visor móvil tras un fallo de carga
+
+**Frente**
+
+| Campo | Definición |
+|---|---|
+| Pregunta | ERQ-10 · ¿Un estado de error con acción explícita de reintento permite volver a abrir el estudio correcto sin salir de la ficha? |
+| Por qué | BG-03 · recuperar la consulta de estudios. Referencia en MAX: 6.1.4.2 · apertura de estudios sintéticos en Android. |
+| Hipótesis o propósito | B mejora la recuperación tras una carga interrumpida y mantiene el contexto del estudio. |
+| Intervención mínima útil | Estado de error con reintento y referencia visible al estudio sintético. |
+| Segmento y plataforma | Médicos usuarios de Android · Android. |
+
+**Reverso**
+
+| Campo | Definición |
+|---|---|
+| Método y condiciones | Exploratorio comparativo. Referencia: Experiencia de error de referencia en el visor. Evaluación: Estado de error con reintento y referencia visible al estudio sintético. |
+| Métrica o evidencia | X-10 · recuperación correcta sin abandonar la ficha. |
+| Tarea | Abrir un estudio, observar un fallo controlado y reintentar tras restaurar la conexión simulada. |
+| Escala | Piloto exploratorio de 6 médicos con casos equivalentes AB/BA. |
+| Regla de decisión | Avanzar si aumenta la recuperación y B jamás presenta un estudio distinto al del caso asignado. |
+| Control de riesgo | Fallos controlados en emulador y documentos sintéticos. No usar URLs firmadas reales en las métricas. |
+| Estado | Diseño pendiente de ejecución. |
+
 ## 8.2. Experiment Design
+
+El diseño confirmatorio y el control de multiplicidad de esta sección se aplican a EXP-01, EXP-02 y EXP-03. Para EXP-04 a EXP-10 se usan las condiciones y decisiones de sus tarjetas. Sus resultados exploratorios o técnicos se registran por separado.
 
 El diseño establece cómo obtener evidencia útil para las tres preguntas seleccionadas. Define de antemano los resultados principales, los controles, la escala, las reglas de análisis y el seguimiento mínimo. Cualquier cambio relevante debe registrarse antes de la fase confirmatoria, con su motivo y versión del protocolo.
 
@@ -5024,6 +5434,20 @@ Se define una **condición** como el bloque completo de tareas que un participan
 M-01 y M-02 contribuyen a estudiar BG-03; M-03 a M-05, la operación de agenda de BG-04; y M-06 a M-09, la utilidad de preferencias asociada con BG-05. M-10 protege la validez de la medición. M-09 es una pregunta propia del equipo, no un instrumento SUS o NPS validado.
 
 Estos estudios no miden directamente el ahorro frente al papel, el porcentaje de atenciones de un consultorio ni la personalización voluntaria durante dos semanas. Por tanto, sus resultados no bastarán para declarar cumplidas las metas completas BG-03, BG-04 y BG-05.
+
+#### Métricas para EXP-04 a EXP-10
+
+Estas medidas complementan M-01 a M-10. Se informarán por estudio y con su denominador explícito. Un denominador vacío se registra como no calculable.
+
+| ID | Medida | Unidad y cálculo |
+|---|---|---|
+| X-04 | Paso de primera ayuda o abandono | Número de bloques por paso y tipo de resultado sobre total de bloques válidos de EXP-02. |
+| X-05 | Barrera de lectura por tarea | Número de tareas con barrera observada por categoría sobre tareas válidas. Permite seleccionar más de una categoría por tarea. |
+| X-06 | Comprensión del acceso en el prototipo | Participantes que identifican correctamente destinatario, duración y revocación sobre participantes con evaluación válida. |
+| X-07 | Selección del destino de entrada | Respuestas correctas sobre intentos válidos por segmento y variante. El porcentaje se calcula por separado para médicos y pacientes. |
+| X-08 | Recuperación correcta de adjunto | Casos que recuperan el adjunto pendiente sin duplicar consulta ni adjuntos sobre casos válidos con fallo simulado. |
+| X-09 | Contrato técnico de edición obsoleta | Casos que cumplen la respuesta y el estado esperado sobre casos técnicos ejecutados. Se enumeran por separado los controles críticos. |
+| X-10 | Recuperación del visor | Casos que cargan el estudio correcto desde la misma ficha tras un fallo simulado sobre casos válidos en los que se recupera la conexión. |
 
 ### 8.2.3. Measures.
 
@@ -5230,11 +5654,17 @@ La participación y el registro deben explicarse antes de comenzar. Se propone c
 
 Los entregables previstos son el protocolo versionado, los diccionarios de métricas y eventos, la hoja de observación, los registros seudonimizados, el informe de calidad y el análisis agregado. Se generarán durante la ejecución posterior; en esta sección se documenta su diseño, no se presentan datos recogidos ni conclusiones experimentales.
 
+#### Captura complementaria de las tarjetas EXP-04 a EXP-10
+
+Para EXP-04 y EXP-05 la hoja del observador amplía los registros de EXP-02 y EXP-03 con paso, categoría y tarea. Para EXP-06 y EXP-07 la rúbrica conserva únicamente rol del estudio, variante, respuestas evaluadas y resultado. EXP-08 y EXP-10 registran fallo simulado, reintento y corrección del resultado. EXP-09 conserva el identificador del caso técnico, código HTTP, código de negocio cuando corresponda y la verificación del estado esperado. Los campos adicionales deberán validarse en un esquema versionado antes de habilitar la captura. Los participantes y los datos reales quedan separados de los artefactos técnicos.
+
 ## 8.3. Experimentation
 
 La experimentación propuesta materializa las intervenciones mínimas de EXP-01, EXP-02 y EXP-03 mediante variantes To-Be y requisitos verificables. Se mantienen las preguntas, hipótesis, métricas y condiciones de 8.1 y 8.2. El objetivo es preparar una comparación controlada del producto actual con alternativas concretas, y posteriormente recoger evidencia para decidir sobre su incorporación.
 
 **Estado de la experimentación:** las variantes, la instrumentación y las sesiones con participantes de EXP-01 a EXP-03 continúan pendientes. En cambio, 8.3.1 y 8.3.2 catalogan funcionalidades ya implementadas en el código revisado de MAX, con énfasis en web de escritorio, landing y backend. Ese catálogo no demuestra beneficios experimentales, reclutamiento ni mediciones, y no sustituye la evidencia de pruebas y disponibilidad del capítulo VII.
+
+La ampliación completa el diseño con EXP-04 a EXP-10. Los incrementos, las dependencias y los cuatro sprints propuestos de 8.3.3 conservan la comparación pareada de los tres experimentos principales y documentan el trabajo pendiente para las diez tarjetas.
 
 #### Experimentos y variables
 
@@ -5275,6 +5705,8 @@ La ejecución solo podrá declararse acreditada cuando existan versiones de las 
 Este catálogo recoge **28 historias funcionales y 7 historias técnicas respaldadas por capacidades presentes en el código de MAX**. El foco es la aplicación web de escritorio, la landing académica y el backend con sus controles de seguridad. La aplicación móvil comparte parte de esos servicios, pero no se amplía aquí con historias exclusivas.
 
 La denominación To-Be conserva la estructura del informe: los criterios describen el comportamiento objetivo de las funcionalidades que ya se encuentran implementadas en las versiones revisadas. El catálogo sustituye el listado anterior de intervenciones e instrumentos propuestos, por lo que se reorganizan sus identificadores `US-TB` y `TS-TB`. La valoración experimental, el tracking de comportamiento, los spikes y las variantes guiadas todavía no implementadas no se contabilizan como historias terminadas.
+
+La tabla de incrementos al final de 8.3.1 incorpora diez historias experimentales US-EX y cuatro habilitadores TS-EX, con criterios verificables. El backlog de estos incrementos se detalla al final de 8.3.2.
 
 Las épicas EP-01 a EP-05 conservan sus nombres. Se utiliza el agrupador documental **EP-LP: Landing Page de MAX** para incorporar la landing ya presentada en los capítulos IV y V, sin modificar las épicas ni las historias del capítulo III. Las prioridades coinciden con el orden de 8.3.2. Los criterios mantienen la estructura Dado–Cuando–Entonces y se vinculan al código de respaldo.
 
@@ -5628,6 +6060,27 @@ Se utiliza exclusivamente la landing académica `1ASI0732-2620-9086/LANDING-PAGE
 - **CA-T07.2, recuperación:** **Dado** que el navegador contiene preferencias guardadas con valores válidos, **cuando** se construye el servicio, **entonces** se recuperan el tema, tamaño y valor booleano de notificaciones.
 - **CA-T07.3, datos no válidos:** **Dado** que el valor almacenado no puede interpretarse o contiene opciones no admitidas, **cuando** se cargan las preferencias, **entonces** se utilizan los valores predeterminados o normalizados correspondientes.
 
+#### Historias To-Be de los experimentos
+
+Se mantienen las historias `US-TB` y `TS-TB` como inventario trazable del producto de referencia. Las historias `US-EX` y `TS-EX` describen los incrementos para las variantes, las rúbricas y la instrumentación. Su estado inicial es **propuesto**. En los subestudios EXP-04 y EXP-05 se usan las sesiones de los estudios principales correspondientes.
+
+| Story ID | Experimento | Historia | Criterio de aceptación | Base |
+|---|---|---|---|---|
+| US-EX-01 | EXP-01 | Como médico, quiero acceder a los estudios del paciente desde su ficha, para evitar perder el contexto durante la búsqueda. | **Dado que** tengo un caso sintético asignado y acceso autorizado, **cuando** selecciono un estudio desde el contexto del paciente, **entonces** el visor muestra el documento correcto y el registro de la tarea permite comprobar acierto y duración. | US-TB-11, US-TB-12, US-TB-16 y US-TB-17 |
+| US-EX-02 | EXP-02 | Como médico, quiero revisar paciente, fecha y horario antes de guardar, para programar o reprogramar la cita correcta. | **Dado que** selecciono un caso sintético de agenda y las reglas de A y B están congeladas, **cuando** confirmo la programación o reprogramación, **entonces** el sistema conserva la cita y sus datos correctos, sin duplicados, y permite verificar el resultado final. | US-TB-19, US-TB-20, US-TB-21 y TS-TB-04 |
+| US-EX-03 | EXP-03 | Como médico, quiero previsualizar los ajustes de lectura antes de aplicarlos, para elegir una configuración que me permita completar mi tarea. | **Dado que** inicio una tarea con mis ayudas habituales disponibles, **cuando** abro los ajustes, pruebo una opción y decido conservarla o descartarla, **entonces** la decisión se refleja en el contenido y puedo completar la tarea con el ajuste elegido. | US-TB-25 y TS-TB-07 como referencia web; ajustes Android observados en 8.1.5 |
+| US-EX-04 | EXP-04 | Como moderador del estudio, quiero indicar el paso y motivo de ayuda o abandono, para distinguir dónde se atasca el recorrido de agenda. | **Dado que** el participante está resolviendo un caso de EXP-02, **cuando** pide ayuda o deja de continuar, **entonces** puedo registrar un paso de la lista y separar ayuda de abandono sin interrumpir la medición más de lo necesario. | US-TB-19 a US-TB-21 |
+| US-EX-05 | EXP-05 | Como moderador del estudio, quiero anotar barreras de lectura y la opción elegida, para relacionar la configuración con dificultades concretas. | **Dado que** termina una tarea de EXP-03, **cuando** anoto una barrera o recibo un comentario, **entonces** puedo relacionar la categoría con tarea y variante sin recopilar información clínica. | EXP-03 y ajustes Android existentes |
+| US-EX-06 | EXP-06 | Como paciente participante, quiero ver a quién, por cuánto tiempo y para qué documento se daría acceso, para explicar y controlar la acción simulada. | **Dado que** consulto un prototipo con un documento sintético, **cuando** reviso las condiciones de acceso y su revocación, **entonces** el prototipo permite identificar las tres condiciones sin conceder acceso real. | ERQ-06 y contexto de los capítulos II y IV |
+| US-EX-07 | EXP-07 | Como visitante, quiero distinguir el acceso médico del alcance para pacientes, para no intentar registrarme con un perfil que no está disponible. | **Dado que** abro la landing de prueba como médico o como paciente, **cuando** leo la llamada a la acción correspondiente, **entonces** identifico el destino adecuado y el alcance disponible antes de pasar a autenticación. | US-TB-26 a US-TB-28 y revisión UX de la landing de MAX |
+| US-EX-08 | EXP-08 | Como médico, quiero saber qué documentos se guardaron y reintentar los fallidos, para conservar la atención y evitar duplicados. | **Dado que** una atención de prueba se guardó con un archivo pendiente, **cuando** uso la acción de reintento, **entonces** se intenta cargar solo ese archivo y la atención conserva su identificador. | US-TB-15, US-TB-23 y TS-TB-06 |
+| US-EX-09 | EXP-09 | Como médico, quiero recibir una indicación clara si alguien modificó el registro antes que yo, para recargarlo y decidir cómo editar sin sobrescribir datos recientes. | **Dado que** envío una edición sintética con una versión anterior a la actual, **cuando** la API procesa la solicitud, **entonces** responde 409 con un código estable, conserva la versión vigente y el cliente puede sugerir recargar. | TS-TB-04 y control de versión actual |
+| US-EX-10 | EXP-10 | Como médico, quiero reintentar la apertura cuando falla una carga, para continuar con el estudio que ya seleccioné. | **Dado que** el estudio sintético no carga por un fallo simulado, **cuando** recupero la conexión y pulso reintentar, **entonces** el visor vuelve a solicitar ese estudio y mantiene su contexto y sus permisos. | 6.1.4.2 · apertura de estudios sintéticos en Android |
+| TS-EX-01 | Transversal | Como equipo de experimentación, quiero versionar las variantes, los casos y la asignación, para reproducir la comparación sin interferencias. | **Dado que** un experimento pasa a preparación, **cuando** se genera su paquete de prueba, **entonces** quedan identificados experimento, variante, versión, rúbrica, semilla o secuencia y conjunto sintético. | 8.2.8 y 8.3.3 |
+| TS-EX-02 | Transversal | Como equipo de experimentación, quiero registrar el inicio, el final y el resultado con un código seudónimo, para obtener métricas reproducibles con datos mínimos. | **Dado que** un participante consiente el registro en el ambiente de prueba, **cuando** se emite un evento permitido, **entonces** el esquema valida su versión y campos, deduplica por event_id y conserva solamente los datos previstos. | 8.2.8 y 8.3.3 |
+| TS-EX-03 | Transversal | Como equipo de desarrollo, quiero comprobar ambas condiciones y sus contratos en CI, para asociar cada resultado a un artefacto y commit. | **Dado que** una propuesta de cambio incluye una variante y sus pruebas, **cuando** se ejecuta el pipeline en el entorno aislado, **entonces** el resumen conserva el SHA, condiciones evaluadas, resultado por prueba, enlaces a artefactos y fallos detectados. | 8.2.8 y 8.3.3 |
+| TS-EX-04 | Transversal | Como equipo de experimentación, quiero contrastar la captura con la rúbrica y exportar métricas agregadas, para sustentar una decisión después del piloto. | **Dado que** hay registros autorizados de una sesión real, **cuando** se validan y analizan las observaciones, **entonces** se informan denominadores, faltantes, duplicados, efectos descriptivos y decisiones según el protocolo vigente. | 8.2.8 y 8.3.3 |
+
 ### 8.3.2. To-Be Product Backlog
 
 El Product Backlog consolida las mismas **35 historias** del catálogo anterior, sin incorporar funcionalidades hipotéticas. El orden agrupa primero el acceso y la administración, luego pacientes, estudios, agenda y atenciones, preferencias y landing; finalmente presenta los habilitadores técnicos. Es un orden documental de valor y alcance, no la cronología en que se construyeron las funcionalidades ni una autorización para ignorar sus dependencias.
@@ -5724,6 +6177,115 @@ La landing dispone de contenido y enlaces al producto. Sus enlaces legales de ma
 La preparación y ejecución de EXP-01 a EXP-03 conserva las condiciones de 8.1 y 8.2. Se documentarán las variantes, instrumentos, consentimiento, sesiones y resultados cuando existan. El catálogo y el backlog de funciones implementadas no acreditan esas actividades ni los beneficios planteados en las hipótesis.
 
 Esta tabla es el registro documental del backlog. La publicación del tablero en una herramienta de gestión, su enlace y captura requieren evidencia real; no se incorpora una URL ficticia ni se atribuye a este cambio una publicación que no se ha realizado.
+
+#### Product Backlog de los incrementos experimentales
+
+Los incrementos se ordenan según sus dependencias de entrega. Sus estimaciones son provisionales y se registran por separado de los 140 puntos de referencia del producto existente.
+
+| Orden de entrega | ID | Título | Experimento | Dependencia | Story Points | Estado |
+|---:|---|---|---|---|---:|---|
+| 1 | TS-EX-01 | Congelar protocolos y casos sintéticos | Transversal | Protocolo vigente | 3 | Propuesto |
+| 2 | TS-EX-02 | Instrumentar eventos y observaciones | Transversal | TS-EX-01 | 5 | Propuesto |
+| 3 | US-EX-01 | Abrir el estudio correcto desde el contexto del paciente | EXP-01 | TS-EX-01, TS-EX-02 | 5 | Propuesto |
+| 4 | US-EX-07 | Identificar el acceso correcto desde la landing | EXP-07 | TS-EX-01, TS-EX-02 | 3 | Propuesto |
+| 5 | TS-EX-03 | Verificar variantes y empaquetar evidencia en CI | Transversal | TS-EX-01, TS-EX-02 | 5 | Propuesto |
+| 6 | US-EX-02 | Revisar la cita antes de confirmar | EXP-02 | TS-EX-03 y revisión de reglas de agenda | 8 | Propuesto |
+| 7 | US-EX-04 | Registrar el paso donde se solicita ayuda en agenda | EXP-04 | US-EX-02 | 2 | Propuesto |
+| 8 | US-EX-08 | Reintentar únicamente los adjuntos pendientes | EXP-08 | TS-EX-03 y casos de fallo parcial | 5 | Propuesto |
+| 9 | US-EX-09 | Identificar un conflicto de versión y recargar | EXP-09 | TS-EX-03 y contrato de versión vigente | 5 | Propuesto |
+| 10 | US-EX-03 | Previsualizar ajustes de lectura en Android | EXP-03 | TS-EX-03 y cliente Android de prueba | 5 | Propuesto |
+| 11 | US-EX-05 | Registrar barreras de lectura por tarea | EXP-05 | US-EX-03 | 2 | Propuesto |
+| 12 | US-EX-10 | Volver a cargar un estudio desde la misma ficha | EXP-10 | TS-EX-03 y simulación de carga fallida | 5 | Propuesto |
+| 13 | US-EX-06 | Entender qué acceso otorgaría el prototipo | EXP-06 | TS-EX-01 y prototipo sin permisos reales | 3 | Propuesto |
+| 14 | TS-EX-04 | Conciliar registros y dejar un análisis reproducible | Transversal | TS-EX-02, TS-EX-03 y registros válidos del piloto | 3 | Propuesto |
+| | **Total** | **10 historias experimentales y 4 habilitadores técnicos** | | | **59** | |
+
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
+
+El ciclo previsto conecta **pregunta → tarjeta → historia → cambio revisado → pruebas CI → artefacto versionado → piloto → análisis**. Cada PR de variante incorporará su ID `EXP`, las historias vinculadas y el caso sintético reproducible. CI debe verificar A y B y conservar resultados, SHA y artefactos. El equipo revisará la rúbrica y los eventos antes de reclutar, probará en un entorno aislado y tomará una decisión registrada después de analizar los datos.
+
+| Etapa | Control | Registro que se conservará |
+|---|---|---|
+| Diseñar | Congelar variante, métricas, reglas y casos por experimento | Tarjeta y protocolo con versión |
+| Construir | PR revisada y pruebas por plataforma | SHA, estado de CI y reportes |
+| Verificar | Probar selección de variante, permisos, errores y resultados con datos sintéticos | Casos reproducibles y capturas de A/B |
+| Preparar piloto | Confirmar entorno, consentimiento y calidad de captura | Asignación, rúbrica y catálogo de eventos |
+| Evaluar | Conciliar registros, detallar pérdidas y aplicar las reglas de decisión | Métricas agregadas y decisión por experimento |
+
+La integración continua y los reportes de los capítulos VI y VII son la base verificable. Las pruebas de variantes, el despliegue experimental y las sesiones permanecen pendientes. El [workflow de monitoreo](.github/workflows/monitoring.yml) observa disponibilidad HTTP y la [ejecución archivada](docs/evidencias/monitoring/github-43329875776/verification.json) aporta evidencia operativa independiente de la medición experimental.
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+Los cuatro sprints representan una propuesta de secuencia. Los responsables y las fechas se acuerdan en planificación. La incorporación de una historia a un sprint indica alcance previsto.
+
+| Sprint | Objetivo | Historias | Componente | Entregable esperado | Puntos | Estado |
+|---:|---|---|---|---|---:|---|
+| 1 | Preparar medición, búsqueda y entrada desde la landing | TS-EX-01, TS-EX-02, US-EX-01, US-EX-07 | Web, landing y soporte técnico | Rúbrica, asignación, datos sintéticos, variantes web y landing y esquema de eventos | 16 | Planificado |
+| 2 | Verificar agenda, adjuntos y contratos | TS-EX-03, US-EX-02, US-EX-04, US-EX-08, US-EX-09 | Web y backend | Variantes de agenda y adjuntos, observación moderada y prueba de integridad de versión | 25 | Planificado |
+| 3 | Preparar legibilidad y recuperación en Android | US-EX-03, US-EX-05, US-EX-10 | Android | APK de pruebas, ajustes con previsualización, rúbrica de lectura y fallo de visor controlado | 12 | Planificado |
+| 4 | Evaluar el concepto para pacientes y preparar el análisis | US-EX-06, TS-EX-04 | Prototipo y análisis | Prototipo sin permisos reales y análisis reproducible cuando existan registros del piloto | 6 | Planificado |
+| | **Total** | **14 historias** | | | **59** | |
+
+**Desglose de tareas por sprint**
+
+| Sprint | Task ID | Story ID | Tarea | Resultado esperado | Responsable | Estado |
+|---:|---|---|---|---|---|---|
+| 1 | EX-T01 | TS-EX-01 | Versionar casos y asignaciones | Publicar una matriz de casos sintéticos y preparar secuencias AB/BA reproducibles. | Por asignar | Por hacer |
+| 1 | EX-T02 | TS-EX-02 | Definir validación y deduplicación | Crear el diccionario de eventos y comprobar registros válidos, incompletos y repetidos. | Por asignar | Por hacer |
+| 1 | EX-T03 | US-EX-01 | Preparar el recorrido de estudios | Probar paciente, estudio y visor correctos con dos conjuntos equivalentes de casos. | Por asignar | Por hacer |
+| 1 | EX-T04 | US-EX-07 | Preparar destinos por perfil en la landing | Comprobar la ruta del médico y la comprensión del alcance de pacientes. | Por asignar | Por hacer |
+| 2 | EX-T05 | TS-EX-03 | Ejecutar pruebas de A y B en CI | Publicar resultados y vincular cada artefacto al commit de las variantes. | Por asignar | Por hacer |
+| 2 | EX-T06 | US-EX-02 | Construir el resumen de agenda | Verificar programación y reprogramación con reglas equivalentes y sin duplicados. | Por asignar | Por hacer |
+| 2 | EX-T07 | US-EX-04 | Preparar la rúbrica de fricción | Definir pasos y categorías para observar ayuda y abandono en EXP-02. | Por asignar | Por hacer |
+| 2 | EX-T08 | US-EX-08 | Preparar el reintento parcial | Simular un adjunto fallido y comprobar que se reintenta únicamente ese archivo. | Por asignar | Por hacer |
+| 2 | EX-T09 | US-EX-09 | Probar el contrato de edición obsoleta | Comprobar la respuesta al conflicto, la autorización y la conservación de la versión vigente. | Por asignar | Por hacer |
+| 3 | EX-T10 | US-EX-03 | Preparar previsualización en Android | Comprobar aplicación, reversión y conservación de ayudas habituales. | Por asignar | Por hacer |
+| 3 | EX-T11 | US-EX-05 | Preparar la rúbrica de lectura | Vincular categorías de barreras con las tareas y condiciones de EXP-03. | Por asignar | Por hacer |
+| 3 | EX-T12 | US-EX-10 | Simular y recuperar fallos del visor | Verificar que el reintento permanece en el estudio seleccionado. | Por asignar | Por hacer |
+| 4 | EX-T13 | US-EX-06 | Preparar el prototipo de acceso | Validar que el prototipo explica destinatario, plazo y revocación sin conceder permisos. | Por asignar | Por hacer |
+| 4 | EX-T14 | TS-EX-04 | Conciliar y analizar el piloto | Validar capturas y calcular métricas agregadas cuando haya datos autorizados. | Por asignar | Por hacer |
+
+**Cierre por historia.** Registrar una PR o revisión, el artefacto generado y los resultados de los criterios de aceptación. Para las historias de análisis, conservar un reporte agregado con la calidad y las limitaciones de la captura. Si la variante está preparada pero las sesiones no comenzaron, registrar únicamente el cierre técnico.
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+**Experimentos relacionados.** EXP-07 y, como insumo de comunicación, EXP-06.
+
+**Evidencia de referencia disponible.** La landing académica publicada ofrece información y acceso al frontend. El [reporte de GitHub Actions de la landing](docs/evidencias/reportes/landing-academic-actions.json) y la [ejecución de comprobaciones HTML](https://github.com/1ASI0732-2620-9086/LANDING-PAGE/actions/runs/37694657336) respaldan las comprobaciones de la versión evaluada en 6.1.
+
+![Comprobaciones automatizadas de la landing académica de MAX](assets/MAX-CI-Landing-Pruebas.png)
+
+**Evidencia To-Be pendiente.** Capturas A y B de las llamadas a la acción, prueba del destino por segmento, registro agregado de decisiones y enlace a la ejecución de CI del cambio.
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+**Experimentos relacionados.** EXP-01, EXP-02, EXP-04, EXP-08 y la integración de EXP-09.
+
+**Evidencia de referencia disponible.** Los [recorridos web de Playwright](docs/evidencias/reportes/system-web.json) y el [run de integración](https://github.com/PersonalProjects5443/MAX_DEV_FRONT/actions/runs/37701471163) documentan la verificación de los recorridos descritos en 6.1.4.1.
+
+![Resultado de los recorridos de sistema web de MAX](assets/MAX-System-Web-Resultados.png)
+
+**Evidencia To-Be pendiente.** Grabaciones o capturas con casos sintéticos de las condiciones A/B, pruebas de resultado correcto, recuperación de adjuntos y manejo de conflicto, más el reporte por SHA.
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+**Experimentos relacionados.** EXP-03, EXP-05 y EXP-10.
+
+**Evidencia de referencia disponible.** El [reporte de la prueba de sistema Android](docs/evidencias/reportes/android-system-evidence-final.json) documenta un recorrido con datos sintéticos. El [run de Android CI](https://github.com/1ASI0732-2620-9086/MOBILE/actions/runs/37694655470) aporta una referencia de pruebas automatizadas del cliente Flutter.
+
+![Resultado de la prueba de sistema Android de MAX](assets/MAX-System-Android-Resultados.png)
+
+**Evidencia To-Be pendiente.** APK de pruebas identificada, capturas de previsualización y reintento, pruebas de navegación y confirmación del estudio correcto y rúbrica de lectura y accesibilidad. La plataforma evaluada será Android.
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+**Experimentos relacionados.** EXP-08 y EXP-09. Las variantes de búsqueda y agenda dependen de los contratos existentes y sus permisos.
+
+**Evidencia de referencia disponible.** El [reporte de validación aislada](docs/evidencias/reportes/backend-final-isolated.log) y el [run de integración del backend](https://github.com/PersonalProjects5443/MAX_DEV_BACK/actions/runs/37694651919) respaldan las pruebas documentadas en el capítulo VI. Los [escenarios BDD archivados](docs/evidencias/reportes/bdd.json) permiten rastrear comportamientos HTTP del producto base.
+
+![Evidencia de integración del backend de MAX](assets/MAX-CI-Backend-Integracion.png)
+
+**Evidencia To-Be pendiente.** PR del contrato de conflicto, verificaciones de autorización y de conservación de la versión vigente, casos controlados de fallo parcial de adjuntos y reportes CI de solicitudes y respuestas sintéticas. Si se implementa un recolector, se agregará evidencia de validación, deduplicación y minimización de datos para el mismo SHA.
 
 
 
