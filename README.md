@@ -5688,6 +5688,68 @@ Este material audiovisual forma parte de la presentación de MAX durante la etap
 
 **URL:** https://youtu.be/Si-qPFOEJAI
 
+### 8.6.2. Resumen usando Gees Framework
+
+El presente apartado sintetiza el estado de **MAX (Medical Assistance Expert)** durante la fase de *To-Be Software Platform Pre-launch*, considerando la problemática identificada, la propuesta de valor, las funcionalidades implementadas, las evidencias técnicas y las actividades de validación experimental.
+
+Debido a que el enunciado académico no especifica las dimensiones del Gees Framework, el resumen se organiza mediante criterios de análisis del producto y su preparación para el lanzamiento. Esta estructura es provisional y no supone una aplicación formal de dimensiones no documentadas.
+
+#### Resumen general del producto
+
+| Dimensión de análisis | Descripción aplicada a MAX |
+|---|---|
+| **Problemática** | La información de pacientes, citas y estudios médicos puede encontrarse distribuida entre documentos físicos, agendas y diferentes herramientas digitales, dificultando su consulta y organización. |
+| **Público objetivo** | Profesionales médicos y personal del consultorio. El proyecto también considera las necesidades de los pacientes en su investigación inicial. |
+| **Propuesta de valor** | Centralizar la información clínica y las actividades administrativas del consultorio mediante una plataforma digital integrada. |
+| **Solución desarrollada** | Aplicaciones web y Android conectadas a servicios backend para gestionar pacientes, citas, consultas y estudios médicos. |
+| **Tecnologías utilizadas** | Angular, Flutter, Spring Boot y MySQL, junto con servicios de despliegue y herramientas de integración continua. |
+| **Funcionalidades principales** | Autenticación, gestión de pacientes, administración de citas, registro de consultas, consulta de historiales y organización de estudios. |
+| **Verificación técnica** | El proyecto cuenta con documentación de pruebas de software, controles de seguridad y evidencias de integración continua presentadas en los capítulos VI y VII. |
+| **Experimentación** | Se han diseñado tres experimentos para evaluar la búsqueda de estudios, la gestión de citas y la legibilidad en Android. |
+| **Estado previo al lanzamiento** | Se dispone de componentes funcionales, documentación técnica y material audiovisual. La validación de las mejoras experimentales y las condiciones de liberación ampliada requieren evaluación adicional. |
+
+#### Propuesta de valor y beneficios esperados
+
+MAX busca facilitar las actividades de gestión clínica mediante la centralización de información en un entorno digital.
+
+Su propuesta de valor se relaciona con tres beneficios principales:
+
+1. **Organización:** mantener información de pacientes, citas, consultas y estudios dentro de una misma plataforma.
+2. **Accesibilidad:** permitir el acceso a las funcionalidades disponibles mediante aplicaciones web y móvil.
+3. **Eficiencia:** reducir las dificultades de búsqueda y gestión identificadas durante la investigación inicial.
+
+Estos beneficios representan los objetivos del producto y deben distinguirse de resultados cuantitativos efectivamente comprobados.
+
+#### Validación y mejora continua
+
+El enfoque de *Experiment-Driven Development* de MAX contempla tres experimentos:
+
+| ID | Experimento | Aprendizaje esperado |
+|---|---|---|
+| EXP-01 | Localización de estudios médicos | Determinar si un recorrido focalizado reduce el tiempo de búsqueda sin afectar la precisión. |
+| EXP-02 | Gestión de citas | Evaluar si un flujo guiado facilita la programación y reprogramación de citas. |
+| EXP-03 | Legibilidad en Android | Determinar si una configuración guiada mejora el desempeño de tareas móviles. |
+
+Los experimentos cuentan con hipótesis, métricas y condiciones de evaluación documentadas. Sin embargo, según el estado registrado en el informe, su ejecución continúa pendiente de acreditación.
+
+Los resultados que se obtengan permitirán orientar la priorización de futuras mejoras y las decisiones de evolución de MAX.
+
+#### Presentación del producto
+
+Como parte de las actividades de comunicación previas al lanzamiento, se elaboró un video introductorio destinado a presentar la propuesta de valor y las principales características de MAX.
+
+**About-the-Product Intro Video:**
+
+https://youtu.be/Si-qPFOEJAI
+
+El material constituye una evidencia audiovisual de presentación del producto y complementa la documentación funcional y técnica del proyecto.
+
+#### Consideraciones previas al lanzamiento
+
+Antes de una liberación ampliada, el equipo deberá considerar la validación de las funcionalidades con usuarios representativos, la protección de la información clínica, la revisión de los mecanismos de seguridad y la evaluación de las mejoras experimentales.
+
+También será necesario mantener la trazabilidad entre las necesidades identificadas, las funcionalidades implementadas y los resultados obtenidos durante las siguientes evaluaciones.
+
 
 ## Conclusiones
 
