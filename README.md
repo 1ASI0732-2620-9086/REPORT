@@ -5676,6 +5676,19 @@ La preparación y ejecución de EXP-01 a EXP-03 conserva las condiciones de 8.1 
 
 Esta tabla es el registro documental del backlog. La publicación del tablero en una herramienta de gestión, su enlace y captura requieren evidencia real; no se incorpora una URL ficticia ni se atribuye a este cambio una publicación que no se ha realizado.
 
+### 8.6.1. About-the-Product Intro Video
+
+Como parte de la fase de *To-Be Software Platform Pre-launch*, se presenta el video introductorio de **MAX (Medical Assistance Expert)**, cuyo propósito es comunicar la propuesta de valor del producto y dar a conocer la solución desarrollada.
+
+Este material audiovisual forma parte de la presentación de MAX durante la etapa previa a su lanzamiento.
+
+**Video publicado en YouTube:**
+
+[Ver About-the-Product Intro Video de MAX](https://youtu.be/Si-qPFOEJAI)
+
+**URL:** https://youtu.be/Si-qPFOEJAI
+
+
 ## Conclusiones
 
 A continuación, se presentan las conclusiones y recomendaciones derivadas del trabajo realizado durante el desarrollo de **MAX**. Estas consideran los principales resultados obtenidos durante el **AV1**, que comprendió el desarrollo de los capítulos relacionados con la definición de la startup y solución, el levantamiento y análisis de requerimientos, la especificación de requisitos, el diseño del producto y los avances correspondientes a la implementación de la solución.
