@@ -327,6 +327,9 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
     - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
       - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
       - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
+  - [8.4. Experiment Aftermath \& Analysis](#84-experiment-aftermath--analysis)
+      - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+      - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
     - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
     - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
       - [Resumen general del producto](#resumen-general-del-producto)
@@ -5758,6 +5761,28 @@ Se realizaron entrevistas de validación con representantes de los segmentos obj
 | :--- | :--- | :--- | :--- | :--- |
 | **Eriol Jared Constantine Huaytalla Robles**<br>Edad: 20<br>Distrito: San Martín de Porres | Médico General. Atiende en consultorio privado de alto tránsito. | ![Captura de entrevista Eriol](assets/entrevista-eriol.jpg) | **URL:** [Enlace al video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231f412_upc_edu_pe/IQD9lt9xgWIgTLImwPkbs04XASlD94ZmoScldnkZm-wvRM0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=07Z96H)<br>**Inicio:** 00:00<br>**Duración:** 2:06 | Logró registrar al paciente y agendar la cita con gran rapidez, indicando que la nomenclatura de los menús es muy lógica para el día a día. Tuvo una ligera demora de unos segundos ubicando la pestaña "Estudios", pero luego adjuntó la placa correctamente. Validó que el sistema le ahorraría mucho tiempo frente al papel, pero recomendó implementar arrastrar y soltar para subir los PDFs más rápido. |
 | **Engels Cale Villar Falero**<br>Edad: 21<br>Distrito: Callao | Médico Cardiólogo. Actualmente utiliza agenda de escritorio física. | ![Captura de entrevista Engels](assets/entrevista-engels.jpg) | **URL:** [Enlace al video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231f412_upc_edu_pe/IQD025a6R6oaSYvnIY2PevTIAUb3PchpImoWTTnoASiDQo0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7i7xPY)<br>**Inicio:** 00:00 <br>**Duración:** 01:56 | Completó las tareas de manera fluida. Encontró el cambio a Modo Oscuro en la configuración rápidamente y mencionó que los contrastes son adecuados para evitar fatiga visual. Validó de forma muy positiva la alerta automática de cruce de horarios al intentar agendar la cita, destacando que eso evitaría los problemas comunes que tiene con su agenda física. |
+
+## 8.4. Experiment Aftermath & Analysis
+
+#### 8.4.1. Analysis and Interpretation of Results
+
+Tras la ejecución de las sesiones de validación con los usuarios representativos, se contrastó la evidencia cualitativa obtenida con las hipótesis iniciales establecidas para los módulos de Pacientes, Agenda y Estudios.
+
+*   **Validación de Adopción de Agenda Digital:** La hipótesis de que el médico abandonaría la agenda física si el sistema previene errores fue validada. Engels confirmó que la alerta automática de cruce de horarios resuelve un punto de dolor crítico de las agendas de escritorio, lo que genera confianza inmediata en la herramienta.
+*   **Gestión de Expedientes y Estudios:** Se validó la reducción de fricción en la búsqueda de información. Eriol logró registrar un paciente y encontrar su historial rápidamente mediante el buscador. El flujo lógico de los menús demostró estar alineado con el modelo mental del profesional de la salud.
+*   **Ergonomía Digital:** La inclusión del "Modo Oscuro"  demostró ser un acierto. Engels lo identificó rápidamente y validó su utilidad para reducir la fatiga visual en jornadas largas.
+*   **Hallazgos no previstos:** El análisis cualitativo reveló una oportunidad de optimización en la carga de archivos. Aunque la función operativa actual cumple su propósito, Eriol experimentó una leve demora y sugirió implementar un área de arrastrar y soltar para los archivos PDF y placas radiográficas. Esto representa una nueva hipótesis de mejora de tiempos.
+
+#### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+Con la evidencia empírica obtenida, las suposiciones de mayor riesgo (resistencia a la agenda digital y dificultad para encontrar estudios) han sido mitigadas. En consecuencia, el *Question Backlog* se actualiza para enfocarse en nuevas brechas de conocimiento, priorizando la optimización de tiempos y la comunicación externa.
+
+| ID | Pregunta (Experiment-Ready) | Confianza | Riesgo | Impacto | Interés | Prioridad Actual | Estado post-experimento |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Q-01** | ¿Los médicos confiarán en el sistema para gestionar su tiempo sin cruces de citas? | Alta (9/10) | Bajo | Alto | Alto | **Baja** | **Validada.** La prevención de colisiones generó confianza total en los usuarios. |
+| **Q-02** | ¿La previsualización de placas centralizada reduce el tiempo de atención? | Alta (8/10) | Bajo | Alto | Alto | **Baja** | **Validada.** La rápida ubicación de expedientes elimina la búsqueda física. |
+| **Q-03** | ¿Implementar arrastrar y soltar en el módulo de estudios reducirá el tiempo de subida de archivos a la mitad? | Baja (4/10) | Bajo | Medio | Alto | **Alta** | **Nueva priorización.** Surgió como requerimiento directo para agilizar la interacción. |
+| **Q-04** | ¿Los médicos requerirán notificaciones automáticas para evitar el ausentismo de pacientes? | Baja (5/10) | Medio | Alto | Alto | **Alta** | **Nueva priorización.** Es el siguiente riesgo a evaluar para asegurar que las citas agendadas se cumplan. |
 
 ### 8.6.1. About-the-Product Intro Video
 
