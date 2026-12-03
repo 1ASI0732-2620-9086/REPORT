@@ -330,6 +330,8 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
   - [8.4. Experiment Aftermath \& Analysis](#84-experiment-aftermath--analysis)
       - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
       - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+    - [8.5. Continuous Learning](#85-continuous-learning)
+      - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
     - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
     - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
       - [Resumen general del producto](#resumen-general-del-producto)
@@ -5783,6 +5785,21 @@ Con la evidencia empírica obtenida, las suposiciones de mayor riesgo (resistenc
 | **Q-02** | ¿La previsualización de placas centralizada reduce el tiempo de atención? | Alta (8/10) | Bajo | Alto | Alto | **Baja** | **Validada.** La rápida ubicación de expedientes elimina la búsqueda física. |
 | **Q-03** | ¿Implementar arrastrar y soltar en el módulo de estudios reducirá el tiempo de subida de archivos a la mitad? | Baja (4/10) | Bajo | Medio | Alto | **Alta** | **Nueva priorización.** Surgió como requerimiento directo para agilizar la interacción. |
 | **Q-04** | ¿Los médicos requerirán notificaciones automáticas para evitar el ausentismo de pacientes? | Baja (5/10) | Medio | Alto | Alto | **Alta** | **Nueva priorización.** Es el siguiente riesgo a evaluar para asegurar que las citas agendadas se cumplan. |
+
+### 8.5. Continuous Learning
+
+#### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+El ciclo de aprendizaje continuo (*Build - Measure - Learn*) aplicado a la plataforma MAX ha generado conclusiones accionables que el equipo de desarrollo utilizará para iterar el producto. El flujo de aprendizaje se resume en los siguientes puntos:
+
+1.  **Build & Measure:** La arquitectura transaccional diseñada para conectar al Paciente con su Cita y sus Estudios es sólida. Los usuarios comprenden el flujo de trabajo de manera natural porque la plataforma imita el proceso real de una clínica.
+2.  **Learn:**
+    *   *La velocidad de interacción es crítica:* El médico atiende bajo presión de tiempo. Cualquier clic adicional, como buscar un archivo en el explorador de Windows en lugar de arrastrarlo, es percibido como fricción.
+    *   *Prevención sobre corrección:* Funcionalidades proactivas, como advertir sobre un cruce de horarios antes de guardar, aportan mucho más valor percibido que simplemente listar las citas.
+3.  **Next Steps:**
+    *   **Keep :** La lógica de prevención de colisiones en la agenda y la personalización de la interfaz (Modo Oscuro).
+    *   **Improve :** Refinar el componente de carga de archivos para soportar el arrastrar y soltar, respondiendo directamente al hallazgo del experimento.
+    *   **Explore :** Diseñar un experimento a futuro para validar la necesidad de un sistema de recordatorios externos para los pacientes.
 
 ### 8.6.1. About-the-Product Intro Video
 
