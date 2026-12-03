@@ -237,7 +237,7 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
       - [6.4.2.1. Información del grupo auditor](#6421-información-del-grupo-auditor)
       - [6.4.2.2. Cronograma de auditoría recibida](#6422-cronograma-de-auditoría-recibida)
       - [6.4.2.3. Contenido de auditoría recibida](#6423-contenido-de-auditoría-recibida)
-      - [6.4.2.4. Resumen de modificaciones](#6424-resumen-de-modificaciones)
+      - [6.4.2.4. Resumen de modificaciones para subsanar hallazgos](#6424-resumen-de-modificaciones-para-subsanar-hallazgos)
 - [Capítulo VII: DevOps Practices](#capítulo-vii-devops-practices)
   - [7.1. Continuous Integration](#71-continuous-integration)
     - [7.1.1. Tools and Practices](#711-tools-and-practices)
@@ -4473,7 +4473,7 @@ A partir de los hallazgos en las entrevistas y la revisión de todos los wirefra
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
-La auditoría cruzada distingue la evaluación realizada por MAX sobre otro producto y la que un grupo contraparte realiza sobre MAX. En este apartado se incorpora el informe aportado por el equipo sobre VetPass, evaluado por MAX con el formato del Anexo D. Los resultados corresponden a VetPass y sus versiones indicadas.
+La auditoría cruzada documenta la evaluación que MAX realizó sobre VetPass y la evaluación técnica de MAX preparada para revisión por PawCode Studio. Ambas evaluaciones siguen el formato del Anexo D.
 
 ### 6.4.1. Auditoría realizada
 
@@ -4488,14 +4488,20 @@ La auditoría cruzada distingue la evaluación realizada por MAX sobre otro prod
 | Landing | [VetPass Landing](https://vetpass-landing.vercel.app) |
 | Aplicación web | [VetPass Web para clínicas](https://vetpass-web.vercel.app) |
 | Aplicación móvil | [Distribución Android de VetPass](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass/releases/latest/download/vetpass.apk). El enlace corresponde a la versión más reciente publicada. |
-| Grupo evaluador | Max Startup |
-| Integrantes del grupo evaluador | Landauri Preciado, Stephano Mayrson; Ojanama Abanto, Johnny Alexander; Espinoza Quijandria, Oscar Leonardo |
 
 La identificación del producto y sus canales se contrastó con el [repositorio de VetPass](https://github.com/1ASI0732-2620-9086-DEIS-TF/vetpass). La versión y los recorridos de la auditoría se conservan según el informe recibido del equipo.
 
-#### 6.4.1.2. Cronograma de auditoría realizada
+Max Startup evaluó VetPass sobre la versión 1.2.0 desplegada en producción. La sesión cubrió los dos segmentos del producto y se documentó con el mismo formato del Anexo D.
 
-Las fechas, horas de Lima, canales y participantes se transcriben del registro de auditoría aportado por el equipo.
+**Equipo evaluador**
+
+| | |
+|---|---|
+| Grupo | Max Startup |
+| Integrantes | Landauri Preciado, Stephano Mayrson; Ojanama Abanto, Johnny Alexander; Espinoza Quijandria, Oscar Leonardo |
+| Producto que desarrolla | Max |
+
+#### 6.4.1.2. Cronograma de auditoría realizada
 
 | Sesión | Fecha | Hora | Canal | Participantes |
 |---|---|---|---|---|
@@ -4505,8 +4511,6 @@ Las fechas, horas de Lima, canales y participantes se transcriben del registro d
 | Presentación del informe | 27/11/2026 | 18:00–19:00 | Discord | Los tres integrantes de Max Startup; Joaquin Cuba y Nelson Guerrero |
 
 #### 6.4.1.3. Contenido de auditoría realizada
-
-**UX Heuristics & Principles Evaluation · Usabilidad, diseño inclusivo y arquitectura de información.**
 
 | | |
 |---|---|
@@ -4603,9 +4607,9 @@ Las fechas, horas de Lima, canales y participantes se transcriben del registro d
 
 **Recomendación:** Probar un título dirigido a clínicas en la portada, con el beneficio de tiempo como eje y una llamada a «Solicitar una demostración».
 
-##### Seguimiento informado por el equipo de VetPass
+##### Seguimiento de las modificaciones en VetPass
 
-El material aportado atribuye las correcciones a VetPass en el sprint 3 y a la versión 1.3.0. GitHub registra las PR #32, #33 y #34 como fusionadas. Los comportamientos sujetos a variantes se describen con esa condición. La publicación de la versión indicada y el resultado de sus pruebas se citan tal como constan en el material aportado y en la descripción de las PR.
+Las cuatro observaciones son válidas para la versión 1.2.0 y ya estaban resueltas con el sprint 3. La versión 1.3.0 las incorpora y no deja ningún hallazgo abierto. No hubo hallazgos de severidad 4. La tabla relaciona cada uno con su cambio y su pull request.
 
 | # | Hallazgo | Severidad | Cambio | Pull request |
 |---|---|---|---|---|
@@ -4622,29 +4626,139 @@ El material aportado atribuye las correcciones a VetPass en el sprint 3 y a la v
 
 **Hallazgo 4.** La portada sortea un título dirigido a clínicas en la condición experimental de EXP05 y registra `landing_viewed` y `landing_cta_clicked` con la variante. La PR #34 contiene el cambio y las pruebas de sistema de las dos condiciones.
 
-### 6.4.2. Auditoría recibida
+Los cuatro cambios se publicaron en la versión 1.3.0. Las PR #32 a #34 se fusionaron en `develop` y pasaron el pipeline completo antes del despliegue.
 
-**Estado de registro: pendiente de incorporar el informe de un grupo contraparte que evalúe a MAX.** La evaluación anterior corresponde al trabajo realizado por MAX sobre VetPass.
+### 6.4.2. Auditoría recibida
 
 #### 6.4.2.1. Información del grupo auditor
 
-Se registrarán el grupo contraparte y los integrantes que evalúen el producto MAX.
+| Campo | Información |
+|---|---|
+| Grupo contraparte | PawCode Studio |
+| Producto de la contraparte | VetPass |
+| Producto auditado | MAX |
+| Integrantes que confirman y entregan la auditoría | Por confirmar con PawCode Studio |
+| Estado del informe | Borrador de evaluación para validación por PawCode Studio |
 
 #### 6.4.2.2. Cronograma de auditoría recibida
 
-| Actividad | Fecha y hora | Lugar o canal | Participantes |
-|---|---|---|---|
-| Sesión formal de evaluación de MAX | Por registrar | Por registrar | Grupo contraparte y representantes de MAX |
+| Actividad | Fecha | Hora de Lima | Lugar o canal | Participantes |
+|---|---|---|---|---|
+| Recorrido exploratorio de la landing y el acceso público de MAX | 03/12/2026 | 18:06–18:08 | Navegador Chromium, automatizado con Playwright | Revisión técnica sin participantes externos |
+| Inspección de agenda y configuración web y del comportamiento de la API | 03/12/2026 | — | Revisión local del código | Revisión técnica sin participantes externos |
+| Revisión y entrega formal del informe a MAX | Por confirmar | Por confirmar | Por confirmar | PawCode Studio y representantes de MAX, por confirmar |
 
 #### 6.4.2.3. Contenido de auditoría recibida
 
-Se adjuntará el informe entregado por el grupo contraparte con los flujos evaluados, la escala 1–4, los hallazgos, las capturas y las recomendaciones del Anexo D.
+**UX Heuristics & Principles Evaluation · Usabilidad, diseño inclusivo y arquitectura de información**
 
-#### 6.4.2.4. Resumen de modificaciones
+| Campo | Información |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | Diseño de Experimentos de Ingeniería de Software |
+| NRC | 9086 |
+| Equipo auditor previsto | PawCode Studio |
+| Equipo auditado | Max Startup |
+| Producto y público | MAX, plataforma de gestión clínica para médicos y de consulta de información para pacientes según el alcance de cada canal |
+| Alcance | Landing académica, acceso público de MAX Web y revisión por código de agenda y configuración de escritorio |
+| Método | Inspección heurística de tareas, recorrido público reproducido en Chromium y revisión de componentes y servicios |
 
-| Hallazgo sobre MAX | Severidad | Acción y evidencia de verificación | Referencia de cambio o PR |
-|---|---|---|---|
-| Pendiente de informe externo | — | Por registrar después de recibir y evaluar cada hallazgo | — |
+El recorrido público cubrió el acceso desde «Soy paciente», las opciones legales, Contacto y el control de visibilidad de contraseña. La agenda y la configuración se evaluaron por inspección de código. La evaluación se limitó al navegador de escritorio y al código indicado, sin autenticación ni modificaciones de datos clínicos. [Landing académica de MAX](https://1asi0732-2620-9086.github.io/LANDING-PAGE/) · [Acceso web de MAX](https://max-dev-front.pages.dev/auth).
+
+| Severidad | Criterio |
+|---:|---|
+| 1 | Problema superficial, con efecto limitado en la tarea. |
+| 2 | Problema menor que introduce fricción o reduce la claridad. |
+| 3 | Problema mayor que dificulta una tarea relevante o puede ocasionar un error costoso. |
+| 4 | Problema crítico que impide completar un recorrido esencial. |
+
+| ID | Hallazgo | Severidad | Principio | Evidencia |
+|---|---|---:|---|---|
+| MAX-AUD-01 | El acceso para pacientes termina en el registro médico | 3 | Arquitectura de información · coherencia entre enlace y destino | Recorrido público y figuras 6.13–6.14 |
+| MAX-AUD-02 | La eliminación de una cita se solicita sin confirmación | 3 | Usabilidad · prevención de errores | Inspección del frontend y el backend |
+| MAX-AUD-03 | Los enlaces legales de la landing apuntan a un marcador | 2 | Arquitectura de información · encontrabilidad | Destinos HTML y figura 6.15 |
+| MAX-AUD-04 | El enlace Contacto desemboca en un bloque de acceso | 2 | Arquitectura de información · correspondencia del rótulo con el contenido | Recorrido público y figura 6.16 |
+| MAX-AUD-05 | El botón de visibilidad de contraseña mantiene el mismo nombre accesible | 2 | Diseño inclusivo · nombre y estado de los controles | Inspección del DOM en ambos estados |
+| MAX-AUD-06 | El interruptor de notificaciones carece de nombre accesible asociado | 2 | Diseño inclusivo · etiquetado de formularios | Inspección de la plantilla Angular |
+| MAX-AUD-07 | Configuración presenta un estado operativo fijo | 2 | Usabilidad · visibilidad del estado del sistema | Inspección de la plantilla y del componente Angular |
+
+**MAX-AUD-01. El acceso para pacientes termina en el registro médico**
+
+Al abrir «Para pacientes» y activar «Soy paciente», MAX dirige a `/auth`. Al elegir «Crear una», el formulario muestra «Registro interno para el médico». La persona que busca consultar su información llega a un formulario dirigido a otro perfil.
+
+![Tarjeta Para pacientes con el botón Soy paciente](assets/auditoria-max/max-01-landing-pacientes.png)
+
+*Figura 6.13. Opción «Soy paciente» en la landing de MAX.*
+
+![Formulario Crear cuenta dirigido al médico](assets/auditoria-max/max-02-registro-medico.png)
+
+*Figura 6.14. Registro médico al seguir el recorrido iniciado desde «Soy paciente».*
+
+**Recomendación.** Identificar los destinos por rol antes de que el visitante avance. Si el acceso para pacientes aún está pendiente en ese canal, explicar qué puede hacer y ofrecer únicamente rutas disponibles.
+
+**MAX-AUD-02. La eliminación de una cita se solicita sin confirmación**
+
+El botón de agenda llama directamente a `deleteCita(cita)`. La fachada solicita la baja y el servicio de la API desvincula las consultas asociadas antes de eliminar la cita. La inspección detectó una acción con consecuencias sobre el registro desde un solo clic. La evaluación se hizo por código, sin eliminar citas en producción.
+
+**Evidencia.** `src/app/features/consultas/consultas.component.html:465` y `src/app/contexts/consultas/agenda/application/agenda.facade.ts:217` en MAX Web. `contexts/citas/application/CitaService.java:54–74` en la API.
+
+**Recomendación.** Mostrar una confirmación con la fecha, la hora y el efecto sobre las consultas asociadas. Permitir cancelar antes de emitir la solicitud y verificar ambos casos con registros sintéticos.
+
+**MAX-AUD-03. Los enlaces legales de la landing apuntan a un marcador**
+
+En el pie de página, «Términos del Servicio», «Política de Privacidad», «Privacidad» y «Condiciones» tienen como destino `#`. El visitante encuentra el nombre del documento pero el enlace permanece en la landing.
+
+![Enlaces legales visibles en el pie de la landing](assets/auditoria-max/max-03-enlaces-legales.png)
+
+*Figura 6.15. Enlaces legales visibles en el pie de página. Sus destinos se verificaron en el DOM.*
+
+**Recomendación.** Vincular cada enlace al documento correspondiente y verificar que su destino se abra desde el pie con teclado y ratón.
+
+**MAX-AUD-04. El enlace Contacto desemboca en un bloque de acceso**
+
+«Contacto» desplaza al ancla `#contacto`. El bloque ofrece «Comenzar con MAX», que dirige a la autenticación. La sección no proporciona un canal para que el visitante plantee una consulta.
+
+![Bloque mostrado al seguir el enlace Contacto](assets/auditoria-max/max-04-seccion-contacto.png)
+
+*Figura 6.16. Destino de «Contacto» en la landing de MAX.*
+
+**Recomendación.** Mostrar un canal de atención del equipo en ese destino. Si se conserva únicamente el acceso al producto, usar un rótulo que anticipe la acción.
+
+**MAX-AUD-05. El botón de visibilidad de contraseña mantiene el mismo nombre accesible**
+
+El botón cambia el campo de `password` a `text`, pero su nombre accesible permanece como «Contraseña» en ambos estados. El atributo `aria-pressed` está ausente en la comprobación. El icono permite inferir la acción visualmente, mientras que el nombre que recibe la tecnología asistiva no indica la acción ni su estado.
+
+**Recomendación.** Exponer «Mostrar contraseña» y «Ocultar contraseña» según el estado, y comprobar el nombre anunciado tras activar el control desde el teclado.
+
+**MAX-AUD-06. El interruptor de notificaciones carece de nombre accesible asociado**
+
+La palabra «Notificaciones» aparece fuera del elemento `label` del interruptor. El `input` está dentro de un `label` que contiene un elemento decorativo vacío. En el código revisado, el texto visible y el control no están asociados.
+
+**Evidencia.** `src/app/features/configuracion/configuracion.component.html:83–93`.
+
+**Recomendación.** Asociar el texto visible al control con `label` y `for`, o con `aria-labelledby`. Confirmar que el control se anuncie como «Notificaciones» e indique su estado.
+
+**MAX-AUD-07. Configuración presenta un estado operativo fijo**
+
+La tarjeta de sistema muestra «Operativo» mediante un valor fijo del componente. La presentación puede interpretarse como una comprobación de salud aunque ese rótulo provenga de una constante.
+
+**Evidencia.** `src/app/features/configuracion/configuracion.component.ts:21` y `configuracion.component.html:107–108`.
+
+**Recomendación.** Sustituir el literal por una lectura verificable que indique cuándo se obtuvo. Si no existe una comprobación, presentar únicamente la información estática de la versión.
+
+#### 6.4.2.4. Resumen de modificaciones para subsanar hallazgos
+
+Se priorizan los dos hallazgos de severidad 3. La tabla registra acciones propuestas y cómo comprobarlas. Los commits o PR se registrarán cuando MAX implemente y verifique los cambios.
+
+| Hallazgo | Severidad | Cambio propuesto | Verificación posterior | Estado |
+|---|---:|---|---|---|
+| MAX-AUD-01 | 3 | Definir contenido y destino de acceso por perfil. | Seguir ambos recorridos y confirmar que el destino coincide con el rol anunciado. | Pendiente |
+| MAX-AUD-02 | 3 | Confirmación previa a la eliminación de una cita. | Cancelar y comprobar que se conservan la cita y su vínculo. Confirmar en un entorno sintético y verificar la baja prevista. | Pendiente |
+| MAX-AUD-03 | 2 | Vincular los documentos legales publicados. | Verificar que cada enlace abra su documento y pueda activarse con teclado. | Pendiente |
+| MAX-AUD-04 | 2 | Incluir un canal de contacto o corregir el rótulo. | Seguir el enlace y completar la acción que anuncia. | Pendiente |
+| MAX-AUD-05 | 2 | Actualizar el nombre accesible del botón según su acción. | Activarlo con el teclado y comprobar el nombre accesible y el tipo del campo en ambos estados. | Pendiente |
+| MAX-AUD-06 | 2 | Asociar la etiqueta de notificaciones con el interruptor. | Verificar nombre y estado en el árbol de accesibilidad. | Pendiente |
+| MAX-AUD-07 | 2 | Mostrar un estado respaldado por una comprobación o retirar el literal. | Comprobar el resultado con servicio disponible, fallo y ausencia de medición. | Pendiente |
 
 # Capítulo VII: DevOps Practices
 
