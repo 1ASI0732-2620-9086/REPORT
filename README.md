@@ -328,10 +328,11 @@ URL del repositorio: `[URL del Repositorio de GitHub para el Informe]`
       - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
       - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
   - [8.4. Experiment Aftermath \& Analysis](#84-experiment-aftermath--analysis)
-      - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
-      - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
-    - [8.5. Continuous Learning](#85-continuous-learning)
-      - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+  - [8.5. Continuous Learning](#85-continuous-learning)
+    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+  - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
     - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
     - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
       - [Resumen general del producto](#resumen-general-del-producto)
@@ -5766,7 +5767,7 @@ Se realizaron entrevistas de validación con representantes de los segmentos obj
 
 ## 8.4. Experiment Aftermath & Analysis
 
-#### 8.4.1. Analysis and Interpretation of Results
+### 8.4.1. Analysis and Interpretation of Results
 
 Tras la ejecución de las sesiones de validación con los usuarios representativos, se contrastó la evidencia cualitativa obtenida con las hipótesis iniciales establecidas para los módulos de Pacientes, Agenda y Estudios.
 
@@ -5775,7 +5776,7 @@ Tras la ejecución de las sesiones de validación con los usuarios representativ
 *   **Ergonomía Digital:** La inclusión del "Modo Oscuro"  demostró ser un acierto. Engels lo identificó rápidamente y validó su utilidad para reducir la fatiga visual en jornadas largas.
 *   **Hallazgos no previstos:** El análisis cualitativo reveló una oportunidad de optimización en la carga de archivos. Aunque la función operativa actual cumple su propósito, Eriol experimentó una leve demora y sugirió implementar un área de arrastrar y soltar para los archivos PDF y placas radiográficas. Esto representa una nueva hipótesis de mejora de tiempos.
 
-#### 8.4.2. Re-scored and Re-prioritized Question Backlog
+### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
 Con la evidencia empírica obtenida, las suposiciones de mayor riesgo (resistencia a la agenda digital y dificultad para encontrar estudios) han sido mitigadas. En consecuencia, el *Question Backlog* se actualiza para enfocarse en nuevas brechas de conocimiento, priorizando la optimización de tiempos y la comunicación externa.
 
@@ -5786,9 +5787,9 @@ Con la evidencia empírica obtenida, las suposiciones de mayor riesgo (resistenc
 | **Q-03** | ¿Implementar arrastrar y soltar en el módulo de estudios reducirá el tiempo de subida de archivos a la mitad? | Baja (4/10) | Bajo | Medio | Alto | **Alta** | **Nueva priorización.** Surgió como requerimiento directo para agilizar la interacción. |
 | **Q-04** | ¿Los médicos requerirán notificaciones automáticas para evitar el ausentismo de pacientes? | Baja (5/10) | Medio | Alto | Alto | **Alta** | **Nueva priorización.** Es el siguiente riesgo a evaluar para asegurar que las citas agendadas se cumplan. |
 
-### 8.5. Continuous Learning
+## 8.5. Continuous Learning
 
-#### 8.5.1. Shareback Session Artifacts: Learning Workflow
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
 
 El ciclo de aprendizaje continuo (*Build - Measure - Learn*) aplicado a la plataforma MAX ha generado conclusiones accionables que el equipo de desarrollo utilizará para iterar el producto. El flujo de aprendizaje se resume en los siguientes puntos:
 
@@ -5800,6 +5801,8 @@ El ciclo de aprendizaje continuo (*Build - Measure - Learn*) aplicado a la plata
     *   **Keep :** La lógica de prevención de colisiones en la agenda y la personalización de la interfaz (Modo Oscuro).
     *   **Improve :** Refinar el componente de carga de archivos para soportar el arrastrar y soltar, respondiendo directamente al hallazgo del experimento.
     *   **Explore :** Diseñar un experimento a futuro para validar la necesidad de un sistema de recordatorios externos para los pacientes.
+
+## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
 
